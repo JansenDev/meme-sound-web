@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meme Sound · Tu botonera de sonidos en el móvil</title>
+  <meta name="description" content="App gratuita para Android: importa un video o audio, recorta justo el momento que quieres y tócalo en tu botonera de sonidos. Grupos, modo ráfaga y sin internet.">
+  <meta name="theme-color" content="#6B3FD4">
+  <link rel="icon" href="img/icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Meme Sound">
+  <meta property="og:description" content="Tu botonera de sonidos en el móvil. Recorta cualquier audio o video. Gratis para Android.">
+  <meta property="og:url" content="https://jansendev.github.io/meme-sound-web/">
+  <meta property="og:image" content="https://jansendev.github.io/meme-sound-web/img/compartir.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+<header class="barra">
+  <div class="contenedor barra-interior">
+    <a class="marca" href="#inicio" aria-label="Meme Sound, ir al inicio">
+      <img src="img/icono.svg" alt="" width="36" height="36">
+      <span>Meme Sound</span>
+    </a>
+    <nav aria-label="Secciones">
+      <a href="#funciones">Funciones</a>
+      <a href="#capturas">Capturas</a>
+      <a href="#sonidos">Sonidos</a>
+      <a href="#instalar">Instalar</a>
+    </nav>
+    <a class="boton principal pequeno" href="https://github.com/JansenDev/meme-sound-web/releases/latest/download/MemeSound.apk" data-descarga>Descargar</a>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <section class="hero">
+    <div class="contenedor hero-interior">
+      <div class="hero-texto">
+        <p class="antetitulo">App para Android · Gratis</p>
+        <h1>Tu botonera de memes, <span class="resalte">siempre a un toque</span>.</h1>
+        <p class="entrada">Importa un video o un audio, recorta justo el momento que quieres y guárdalo como un botón. Tócalo las veces que quieras: cada toque suena sin cortar al anterior.</p>
+        <div class="acciones">
+          <a class="boton principal" href="https://github.com/JansenDev/meme-sound-web/releases/latest/download/MemeSound.apk" data-descarga>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
+            Descargar para Android
+          </a>
+          <a class="boton secundario" href="#sonidos">Sonidos de prueba</a>
+        </div>
+        <p class="meta" data-version>Android 8 o superior · Gratis</p>
+        <ul class="sellos" aria-label="Características">
+          <li>Sin internet</li>
+          <li>Sin anuncios</li>
+          <li>Sin registro</li>
+        </ul>
+      </div>
+      <div class="hero-movil" aria-hidden="true">
+        <div class="movil movil-atras"><img src="img/oscuro.webp" alt="" width="540" height="1200"></div>
+        <div class="movil"><img src="img/cuadricula.webp" alt="" width="540" height="1200"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="como-funciona">
+    <div class="contenedor">
+      <h2>Así de fácil</h2>
+      <ol class="pasos">
+        <li>
+          <span class="numero">1</span>
+          <h3>Trae el sonido</h3>
+          <p>Elige un video o audio del móvil, compártelo desde WhatsApp, TikTok o cualquier app, o grábalo con el micrófono.</p>
+        </li>
+        <li>
+          <span class="numero">2</span>
+          <h3>Recórtalo</h3>
+          <p>Mueve las manijas sobre la onda, escúchalo y ajusta al décimo de segundo. De los videos solo se guarda el audio.</p>
+        </li>
+        <li>
+          <span class="numero">3</span>
+          <h3>¡Tócalo!</h3>
+          <p>Cada sonido es un botón de tu botonera. Organízalos en grupos y tócalos cuantas veces quieras, uno encima de otro.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="seccion alterna" id="capturas">
+    <div class="contenedor">
+      <h2>Así se ve</h2>
+      <p class="subtitulo">Capturas reales de la app con el paquete de sonidos de prueba.</p>
+    </div>
+    <div class="carrusel" tabindex="0" aria-label="Capturas de pantalla">
+      <figure><div class="movil"><img src="img/cuadricula.webp" alt="Botonera de un grupo con ocho sonidos de colores, dos sonando a la vez" width="540" height="1200" loading="lazy"></div><figcaption>Una botonera por grupo, con botones de colores</figcaption></figure>
+      <figure><div class="movil"><img src="img/inicio.webp" alt="Pantalla de inicio con todos los sonidos, favoritos y tres grupos" width="540" height="1200" loading="lazy"></div><figcaption>Grupos con emoji y favoritos</figcaption></figure>
+      <figure><div class="movil"><img src="img/lista.webp" alt="Vista de lista con duración, usos y favoritos de cada sonido" width="540" height="1200" loading="lazy"></div><figcaption>O en lista, con duración y usos</figcaption></figure>
+      <figure><div class="movil"><img src="img/editor.webp" alt="Editor de recorte con la forma de onda y las manijas de inicio y fin" width="540" height="1200" loading="lazy"></div><figcaption>Recorte preciso sobre la onda</figcaption></figure>
+      <figure><div class="movil"><img src="img/modos.webp" alt="Ajustes de un sonido con el modo Ráfaga elegido" width="540" height="1200" loading="lazy"></div><figcaption>Elige qué pasa al tocarlo varias veces</figcaption></figure>
+      <figure><div class="movil"><img src="img/oscuro.webp" alt="Botonera en modo oscuro" width="540" height="1200" loading="lazy"></div><figcaption>Modo claro y oscuro</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="seccion" id="funciones">
+    <div class="contenedor">
+      <h2>Todo para tus sonidos favoritos</h2>
+      <div class="rejilla">
+        <article class="funcion">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="13" height="14" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg>
+          <h3>Desde video o audio</h3>
+          <p>MP4, MP3, M4A, notas de voz y más. Importa uno para recortarlo o varios de golpe.</p>
+        </article>
+        <article class="funcion">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1 20 20M8.1 15.9 20 4"/></svg>
+          <h3>Recorte preciso</h3>
+          <p>Forma de onda con zoom, vista previa, ajuste de 0,1 s, aparición y desvanecimiento gradual, y volumen.</p>
+        </article>
+        <article class="funcion">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+          <h3>Botonera o lista</h3>
+          <p>Cada grupo se ve como botones grandes o como lista. Un mismo sonido puede estar en varios grupos.</p>
+        </article>
+        <article class="funcion">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h3l3-7 4 14 3-7h5"/></svg>
+          <h3>Toques que no se pisan</h3>
+          <p>Elige por sonido: superponer, en cola, reiniciar o reproducir/detener. Cada toque cuenta.</p>
+        </article>
+        <article class="funcion">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg>
+          <h3>Modo ráfaga</h3>
+          <p>Toca muchas veces seguidas: los anteriores solo dejan oír su inicio y se apagan, y el último suena completo.</p>
+        </article>
+        <article class="funcion">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="8.5" cy="10" r="1.2"/><circle cx="12" cy="7.5" r="1.2"/><circle cx="15.5" cy="10" r="1.2"/><path d="M12 21a3 3 0 0 1 0-6"/></svg>
+          <h3>Personaliza cada botón</h3>
+          <p>Color, emoji o una imagen tuya, volumen propio y favoritos con estrella.</p>
+        </article>
+        <article class="funcion">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h5"/></svg>
+          <h3>Ordena como quieras</h3>
+          <p>Arrastrando, por nombre, duración, más usados, usados recientemente o recién agregados.</p>
+        </article>
+        <article class="funcion">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>
+          <h3>Copia de seguridad</h3>
+          <p>Exporta todos tus sonidos y grupos a un .zip para pasarlos a otro móvil o compartirlos.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion destacado" id="sonidos">
+    <div class="contenedor paquete">
+      <div class="paquete-icono" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg>
+      </div>
+      <div class="paquete-texto">
+        <p class="antetitulo">Para empezar a jugar ya</p>
+        <h2>Paquete de sonidos de prueba</h2>
+        <p>La app empieza vacía. Si quieres probarla sin buscar audios, descarga este paquete con sonidos de memes ya recortados, con su grupo y su modo de toque configurado.</p>
+        <ol class="lista-pasos">
+          <li><strong>Descarga</strong> <code>MemeSound-sonidos.zip</code> en tu móvil.</li>
+          <li>En Meme Sound abre <strong>Ajustes → Importar copia</strong> y elige el archivo.</li>
+          <li>Pulsa <strong>Agregar</strong>: se suman a tus sonidos sin borrar nada.</li>
+        </ol>
+        <a class="boton principal" href="https://github.com/JansenDev/meme-sound-web/releases/latest/download/MemeSound-sonidos.zip" data-descarga-sonidos>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
+          Descargar sonidos de prueba
+        </a>
+        <p class="meta" data-paquete>Copia de Meme Sound (.zip)</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion" id="privacidad">
+    <div class="contenedor privacidad">
+      <svg class="escudo" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>
+      <div>
+        <h2>Tus sonidos no salen de tu móvil</h2>
+        <p>Meme Sound no tiene permiso para usar internet: Android le impide conectarse. No hay cuentas, ni anuncios, ni rastreo. Solo pide el micrófono, y únicamente si quieres grabar un sonido.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion alterna" id="instalar">
+    <div class="contenedor instalar">
+      <div>
+        <h2>Cómo instalarla</h2>
+        <ol class="lista-pasos">
+          <li><strong>Descarga el archivo</strong> <code>MemeSound.apk</code> desde tu móvil Android.</li>
+          <li><strong>Ábrelo.</strong> Si Android te lo pide, permite «Instalar apps desconocidas» para tu navegador o tu gestor de archivos.</li>
+          <li><strong>Si aparece un aviso de Google Play Protect</strong>, es porque la app no viene de Play Store. Pulsa «Más detalles» y luego «Instalar de todas formas».</li>
+          <li><strong>Para actualizar</strong>, descarga la nueva versión e instálala encima: tus sonidos y grupos se conservan.</li>
+        </ol>
+        <a class="boton principal" href="https://github.com/JansenDev/meme-sound-web/releases/latest/download/MemeSound.apk" data-descarga>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
+          Descargar MemeSound.apk
+        </a>
+        <p class="meta" data-version>Android 8 o superior · Gratis</p>
+      </div>
+      <aside class="requisitos" aria-label="Requisitos">
+        <h3>Requisitos</h3>
+        <ul>
+          <li>Android 8.0 o superior</li>
+          <li>Unos 10 MB libres, más el espacio de tus sonidos</li>
+          <li>Micrófono, solo si quieres grabar</li>
+        </ul>
+        <p>Por ahora solo se puede descargar para Android.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="seccion" id="preguntas">
+    <div class="contenedor estrecho">
+      <h2>Preguntas frecuentes</h2>
+      <details>
+        <summary>¿La app trae sonidos?</summary>
+        <p>No: empieza vacía para que armes tu propia botonera. Si quieres probarla ya, importa el <a href="#sonidos">paquete de sonidos de prueba</a>.</p>
+      </details>
+      <details>
+        <summary>¿Puedo sacar el sonido de un video de TikTok, Instagram o WhatsApp?</summary>
+        <p>Sí. Guarda el video en tu móvil y elígelo desde la app, o pulsa «Compartir» en la otra app y elige Meme Sound. Se abre el editor para recortar y solo se guarda el audio.</p>
+      </details>
+      <details>
+        <summary>¿Qué pasa si toco un botón muchas veces?</summary>
+        <p>Depende del modo que elijas para ese sonido: se superponen, se ponen en cola, vuelve a empezar, se detiene o suena en ráfaga (los anteriores se apagan rápido y el último suena entero).</p>
+      </details>
+      <details>
+        <summary>¿Puedo pasar mis sonidos a otro móvil?</summary>
+        <p>Sí. En Ajustes elige «Exportar copia»: se crea un .zip con todos tus sonidos, grupos y ajustes. En el otro móvil, «Importar copia» y listo. También puedes compartir un sonido suelto desde su menú.</p>
+      </details>
+      <details>
+        <summary>¿Es gratis?</summary>
+        <p>Sí, totalmente gratis y sin anuncios.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <div class="contenedor">
+      <h2>¿Listo para armar tu botonera?</h2>
+      <div class="acciones centradas">
+        <a class="boton principal" href="https://github.com/JansenDev/meme-sound-web/releases/latest/download/MemeSound.apk" data-descarga>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M5 21h14"/></svg>
+          Descargar para Android
+        </a>
+        <a class="boton secundario" href="https://github.com/JansenDev/meme-sound-web/releases/latest/download/MemeSound-sonidos.zip" data-descarga-sonidos>Sonidos de prueba</a>
+      </div>
+      <p class="meta" data-version>Android 8 o superior · Gratis</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="pie">
+  <div class="contenedor">
+    <p>Meme Sound · <a href="https://github.com/JansenDev/meme-sound-web/releases">Todas las versiones</a> · Hecha por <a href="https://jansendev.github.io/">JansenDev</a></p>
+  </div>
+</footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
